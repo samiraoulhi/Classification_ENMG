@@ -167,8 +167,8 @@ EMG-Signal-Classification/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/EMG-Signal-Classification.git
-cd EMG-Signal-Classification
+git clone https://github.com/samiraoulhi/Classification_ENMG.git
+cd Classification_ENMG
 ```
 
 ### 2. Install dependencies
